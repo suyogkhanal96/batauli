@@ -1,0 +1,6 @@
+{
+  "name": "BATAULI",
+  "description": "Premium minimal streetwear e-commerce brand website from Butwal, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
